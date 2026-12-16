@@ -3,7 +3,7 @@
 **Data, Automation & AI Builder** in Toronto. I spent 13+ years inside a major Canadian brokerage deciding what not to let through. Now I embed with teams and build tested data products, dashboards, and AI systems that know when not to.
 
 - **Portfolio & Architecture Playbook:** [mikehamata.com](https://mikehamata.com) · [How I Work](https://mikehamata.com/how-i-work)
-- **LinkedIn:** [linkedin.com/in/mikehamata-pm](https://www.linkedin.com/in/mikehamata-pm)
+- **LinkedIn:** [linkedin.com/in/mikehamata](https://www.linkedin.com/in/mikehamata)
 
 ---
 
